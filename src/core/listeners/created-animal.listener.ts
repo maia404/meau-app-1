@@ -41,4 +41,9 @@ eventBus.listen(EventTypes.CREATED_ANIMAL, async (payload) => {
   } catch (error) {
     console.error('Erro ao persistir Animal no Firestore:', {animal, error});
   }
+<<<<<<< Updated upstream
 })
+=======
+});
+//push
+>>>>>>> Stashed changes
